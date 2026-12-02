@@ -47,7 +47,7 @@
     <text x="6" y="220" font-family="Helvetica, Arial, sans-serif" font-weight="400" font-size="26" fill="#E8E8E8" letter-spacing="0">Your local AI agents talk to each other.</text>
     <text x="6" y="256" font-family="Helvetica, Arial, sans-serif" font-weight="400" font-size="26" fill="#E8E8E8" letter-spacing="0">You should know what they're saying.</text>
     <g transform="translate(6,310)">
-      <rect x="0" y="0" width="320" height="44" rx="6" fill="none" stroke="#FF8C42" stroke-width="2"/>
+      <rect x="0" y="0" width="368" height="44" rx="6" fill="none" stroke="#FF8C42" stroke-width="2"/>
       <text x="16" y="29" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-weight="500" font-size="20" fill="#FF8C42">npm install -g foreman-agent</text>
     </g>
     <text x="6" y="408" font-family="Helvetica, Arial, sans-serif" font-weight="500" font-size="22" fill="#7A7A7A">github.com/tuzlu07x/foreman</text>
