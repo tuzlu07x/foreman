@@ -25,10 +25,10 @@ and least-privilege access.
 </div>
 
 <p align="center">
-  <img src="docs/images/tui-approval.png" alt="Three agents waiting on approval in the Foreman TUI" width="860" />
+  <img src="docs/images/foreman-demo.gif" alt="foreman demo: one agent tries to read .env and another tries to pipe a script into bash; Foreman holds both for approval and both are denied from the TUI" width="860" />
 </p>
 
-<!-- asciinema cast placeholder — drop in once recorded via `examples/phishing-scenario/` -->
+<p align="center"><sub><code>foreman demo</code>: one agent reaches for <code>.env</code>, another is told to pipe a script into bash. Foreman holds both until you answer.</sub></p>
 
 ---
 
