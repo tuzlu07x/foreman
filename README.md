@@ -19,6 +19,7 @@ and least-privilege access.
 [![license](https://img.shields.io/badge/license-MIT-FF8C42)](./LICENSE)
 [![node](https://img.shields.io/badge/node-%E2%89%A522.12-00D084?logo=node.js&logoColor=white)](https://nodejs.org)
 [![platform](https://img.shields.io/badge/platform-macOS%20%C2%B7%20Linux%20%C2%B7%20WSL2-4D9DE0)](#install)
+[![Foreman MCP server on Glama](https://glama.ai/mcp/servers/tuzlu07x/foreman/badges/score.svg)](https://glama.ai/mcp/servers/tuzlu07x/foreman)
 
 **[Website](https://foreman-agent.com)** · **[Install](#install)** · **[Quick start](#quick-start)** · **[MCP Hub](docs/mcp-hub.md)** · **[Foreman Org](docs/org.md)** · **[Security](SECURITY.md)** · **[Roadmap](#roadmap)**
 
